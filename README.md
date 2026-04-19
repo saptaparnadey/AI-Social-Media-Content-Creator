@@ -77,4 +77,4 @@ Gradio GUI → Displayed to User
 | Saptaparna Dey | Project Lead, GUI development & Backend | (GF202564101)
 | Jibran Ramjan Bhagatwale | Testing & Documentation | (GF202569602)
 | Prabhat Sharma | Presentation | (GF202567809)
-| Rishabh Raj | Presentation |()
+| Rishabh Raj | Presentation |(GF202565820)
